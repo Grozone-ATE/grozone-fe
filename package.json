@@ -10,16 +10,16 @@
   },
   "dependencies": {
     "date-fns": "^2.30.0",
-    "formik": "^2.4.2",
+    "formik": "^2.4.9",
     "gray-matter": "^4.0.3",
     "gsap": "^3.11.5",
-    "next": "13.4.3",
+    "next": "^16.5.1",
     "parallax-js": "^3.1.0",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
     "remark": "^14.0.3",
     "remark-html": "^15.0.2",
-    "sass": "^1.49.7",
-    "swiper": "^9.0.0"
+    "sass": "^1.108.2",
+    "swiper": "^12.2.0"
   }
 }
